@@ -1,0 +1,5 @@
+# Local audit outputs & rollback logs (may contain device info — never commit!)
+audit_logs/
+*.log
+*.txt.bak
+.DS_Store

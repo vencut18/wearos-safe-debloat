@@ -1,0 +1,67 @@
+# Hard-protected prefixes & packages (debloat.sh refuses to disable any match)
+# Protects: Samsung Health, Health Monitor (ECG/BP), Health Services, sensors,
+# phone sync, Galaxy Wearable, BT/Wi-Fi/LTE/eSIM/IMS, calls, SMS, notifications,
+# OTA/FOTA updates, Play Services, Play Store, Galaxy Store, Wallets,
+# Find My Watch (SmartThingsFind), Emergency SOS, Core SysUI, Watch Face Engines.
+
+com.samsung.android.wear.shealth
+com.samsung.android.shealthmonitor
+com.samsung.android.service.health
+com.google.android.wearable.healthservices
+com.android.healthconnect.controller
+com.android.health.connect.backuprestore
+com.samsung.android.hardware.sensormanager.permission
+com.google.android.wearable.app
+com.google.wear.services
+com.samsung.android.mcfds
+com.samsung.android.mdecservice
+com.samsung.android.wcs.extension
+com.samsung.android.secondconnection
+com.samsung.android.clientconnection
+com.samsung.wear.contacts.sync
+com.samsung.android.messagebackuprestore
+com.samsung.android.mobileservice
+com.samsung.android.wearable.samsungaccount
+com.samsung.android.scloud
+com.samsung.android.messaging
+com.google.android.apps.messaging
+com.samsung.android.dialer
+com.samsung.android.incallui
+com.samsung.android.app.telephonyui
+com.samsung.advancedcallservice
+com.sec.imsservice
+com.samsung.advp.imssettings
+com.samsung.euicc
+com.samsung.euicc.wmservice
+com.android.bluetooth
+com.sec.android.app.bluetoothagent
+com.android.phone
+com.sec.phone
+com.android.nfc
+com.samsung.android.nfc
+com.wssyncmldm
+com.sec.android.soagent
+com.samsung.android.wearable.setupwizard.fota
+com.google.android.gms
+com.google.android.gsf
+com.google.android.gsmediator
+com.android.vending
+com.sec.android.app.samsungapps
+com.sec.android.sdhms
+com.samsung.android.samsungpay.gear
+com.google.android.apps.walletnfcrel
+com.samsung.android.watch.findmywatch
+com.samsung.android.app.find
+com.samsung.android.watch.stf
+com.samsung.android.watch.safety_assistance
+com.samsung.android.watch.watchface.emergency
+com.samsung.android.wearable.sysui
+com.google.android.apps.wearable.systemui
+com.google.android.clockwork.refsysui.default
+com.samsung.wear.watchface.runtime
+com.google.android.wearable.dwf.receiver
+com.samsung.android.watch.watchface.complicationhelper
+com.samsung.android.watch.watchface.companionhelper
+com.samsung.android.watch.watchface.tickingsound
+com.samsung.android.watch.watchface.schooltime
+com.android.providers.calendar

@@ -1,0 +1,26 @@
+# Format: <package_name>|<plain-English description>
+# Tier 1: Safe standalone bloat (verified on Galaxy Watch 4 Classic LTE, One UI 8.0 Watch).
+# Scripts automatically skip any package not installed/enabled on your watch.
+
+# Bixby (safe if you use Google Assistant / Gemini instead)
+com.samsung.android.bixby.agent|Bixby voice assistant app
+com.samsung.android.bixby.wakeup|Bixby always-listening "Hi Bixby" wake-word service
+
+# Telemetry, diagnostics, retail demo & factory leftovers
+com.samsung.android.watch.runestone.app|Samsung Customization Service (usage profiling/wakeups)
+com.samsung.android.dqagent|Samsung Device Quality Agent (background quality telemetry)
+com.sec.android.diagmonagent|Samsung DiagMonAgent (background crash/diagnostic log reporting)
+com.google.android.apps.wearable.retailattractloop|Retail store display demo loop app
+com.samsung.android.aircommandmanager|Factory Air Command Manager (manufacturing/service wireless test tool; shares system UID)
+
+# Unused novelty preloaded watch faces (active watch face is always auto-protected)
+com.samsung.android.watch.watchface.aremoji|Preloaded AR Emoji watch face
+com.samsung.android.watch.watchface.bitmoji|Preloaded Bitmoji watch face
+com.samsung.android.watch.watchface.animal|Preloaded animated Animal watch face
+com.samsung.android.watch.watchface.endangeredanimal|Preloaded Endangered Animal watch face
+com.samsung.android.watch.watchface.superfiction|Preloaded Superfiction character watch face
+com.samsung.android.watch.watchface.together|Preloaded Together buddy watch face
+
+# Uncomment only if you never migrate watches or run Samsung Members self-tests:
+# com.samsung.android.wear.smartswitchassistant|Smart Switch transfer helper
+# com.samsung.android.watch.selfdiagnostics|Samsung Members watch self-diagnostics tool

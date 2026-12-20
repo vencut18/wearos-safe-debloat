@@ -1,0 +1,27 @@
+# Format: <package_name>|<plain-English description>
+# Tier 2: Optional / situational standalone apps.
+# Only disable packages you explicitly confirm you do not use.
+
+com.samsung.android.watch.cameracontroller|Remote camera shutter/preview for a paired Galaxy phone
+com.samsung.android.mediacontroller|Media playback controller for phone/watch audio
+com.samsung.android.wear.voicerecorder|Standalone Voice Recorder app
+com.samsung.android.app.reminder|Samsung Reminder app
+com.samsung.android.calendar|Samsung Calendar UI app (keeps calendar provider intact)
+com.samsung.android.gallery.watch|Samsung Gallery photo viewer
+com.samsung.android.video.wearable|Samsung Video Player on watch
+com.samsung.android.wear.musictransfer|Transfers local music files from phone to watch
+com.samsung.android.watch.compass|Compass app/complication
+com.samsung.android.watch.worldclock|World Clock app/tile
+com.samsung.android.watch.stopwatch|Stopwatch app
+com.samsung.android.watch.timer|Timer app
+com.samsung.android.watch.weather|Samsung Weather app (keep if you use weather complications)
+com.samsung.android.app.routines|Samsung Modes & Routines integration on watch
+com.google.android.apps.maps|Google Maps navigation on watch
+com.google.android.wearable.assistant|Google Assistant (keep if you use voice commands)
+com.samsung.android.intellivoiceservice|Samsung on-device voice/AI speech engine
+com.samsung.android.sdk.handwriting.watch|Handwriting recognition input for Samsung Keyboard
+com.sds.emm.cloud.knox.samsung|Samsung Knox Manage enterprise MDM (keep if required by work)
+com.monotype.android.font.cooljazz|Bundled Cool Jazz extra font
+com.monotype.android.font.chococooky|Bundled Chococooky extra font
+com.monotype.android.font.rosemary|Bundled Rosemary extra font
+com.monotype.android.font.foundation|Bundled Foundation extra font
